@@ -1,0 +1,52 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 20px 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.prompt {
+  font-size: 19px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin: 0;
+}
+
+.prompt strong {
+  color: var(--accent);
+}
+
+.subPrompt {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin: 8px 0 20px;
+}
+
+.playArea {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  height: min(60vh, 380px);
+  min-height: 300px;
+  border-radius: 24px;
+  background: var(--play-area-bg);
+  overflow: hidden;
+  touch-action: none;
+}
+
+.staticCard {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+}
+
+.hint {
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--text-tertiary);
+}

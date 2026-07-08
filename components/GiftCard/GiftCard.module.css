@@ -1,0 +1,36 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 140px;
+  height: 140px;
+  padding: 16px;
+  border: none;
+  border-radius: 20px;
+  background: var(--card-bg);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+/* transform은 위치 지정(translate)에 쓰이는 컴포넌트가 있어 :active에서 건드리지 않는다 —
+   대신 밝기로 눌림 피드백을 준다 */
+.card:active {
+  filter: brightness(0.95);
+}
+
+.emoji {
+  font-size: 40px;
+  line-height: 1;
+}
+
+.label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: center;
+  word-break: keep-all;
+}

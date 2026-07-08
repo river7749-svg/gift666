@@ -1,0 +1,18 @@
+.evasive {
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  touch-action: none;
+  background: var(--card-bg-highlight);
+}
+
+/* 터치가 주 입력 수단인 기기(모바일)에서는 슬금슬금이 아니라 짧고 튀는 점프로 도망간다 */
+@media (pointer: coarse) {
+  .evasive {
+    transition: transform 140ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .evasive {
+    transition: none;
+  }
+}
